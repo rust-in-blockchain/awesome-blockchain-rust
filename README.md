@@ -280,6 +280,14 @@
   An ongoing Rust implementation of an ERC-4337 (Account Abstraction) Bundler.
 - [Solana VS Code Extension](https://github.com/Ackee-Blockchain/solana-vscode).
   VS Code extension for Solana with built-in static analysis detectors and fuzzing coverage visualization.
+- [priorart](https://github.com/KhomDev/priorart).
+  CLI and MCP server that checks a smart-contract audit finding
+  against saved prior audits, known issues and scope, quoting the evidence.
+  Search and the MCP server read saved files only; `priorart fetch` is the
+  one command that uses the network.
+- [realism-gate](https://github.com/KhomDev/realism-gate).
+  Static checker for Foundry, Solana and Move exploit PoC tests that flags
+  privileged setup, cheatcode state writes and assertions that cannot fail.
 
 ## Contribute
 Contributions are most welcome.
