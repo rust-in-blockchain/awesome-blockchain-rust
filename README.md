@@ -280,6 +280,8 @@
   An ongoing Rust implementation of an ERC-4337 (Account Abstraction) Bundler.
 - [Solana VS Code Extension](https://github.com/Ackee-Blockchain/solana-vscode).
   VS Code extension for Solana with built-in static analysis detectors and fuzzing coverage visualization.
+- [Agent Primitives (ap)](https://github.com/xgbtxy/ap).
+  Zero-dependency pure-Rust CLI & 37-tool MCP server (Official MCP Registry: `io.github.xgbtxy/ap`) with Tree-sitter Solidity AST mapping, inheritance extraction, and 7-axis DeFi smart-contract security attack-surface scanning.
 
 ## Contribute
 Contributions are most welcome.
