@@ -106,6 +106,9 @@
 - [Polymesh](https://github.com/PolymathNetwork/Polymesh).
   The Polymesh blockchain (built on Substrate) is an identity orientated chain
   for the issuance, lifecycle management and settlement of regulated securities.
+- [Quantova](https://github.com/Quantova/Quantova-Chain).
+  Post quantum Layer 1 in Rust with ML-DSA consensus and the Quanta smart contract language.
+
 - [Radix](https://github.com/radixdlt/radixdlt-scrypto).
   Sharded smart contract DeFi platform.
 - [RsNano](https://github.com/simpago/rsnano-node).
