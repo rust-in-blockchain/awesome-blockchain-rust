@@ -280,6 +280,8 @@
   An ongoing Rust implementation of an ERC-4337 (Account Abstraction) Bundler.
 - [Solana VS Code Extension](https://github.com/Ackee-Blockchain/solana-vscode).
   VS Code extension for Solana with built-in static analysis detectors and fuzzing coverage visualization.
+- [RustSec Advisory DB MCP](https://github.com/theluckystrike/rustsec-advisory-db-mcp).
+  Zero-key MCP server for querying the RustSec Advisory Database to audit crate vulnerabilities and CVEs.
 
 ## Contribute
 Contributions are most welcome.
