@@ -26,6 +26,9 @@
   Building the safest and most scalable Layer 1 blockchain..
 - [Bitcoin Cash](https://github.com/be-cash/bitcoin-cash).
   A library for creating and parsing Bitcoin Cash transactions.
+- [Blockle](https://github.com/Blocklechain/blockle).
+  Post-quantum PoW L1: ML-DSA-44 (FIPS 204) lattice signatures instead of
+  secp256k1, a STARK shielded pool, merge-mined from ten algorithm lanes.
 - [Casper](https://github.com/casper-network/casper-node).
   A decentralized L1 PoS blockchain designed to accelerate enterprise and developer adoption.
 - [Chainflip](https://github.com/chainflip-io/chainflip-backend/).
