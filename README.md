@@ -106,6 +106,7 @@
 - [Polymesh](https://github.com/PolymathNetwork/Polymesh).
   The Polymesh blockchain (built on Substrate) is an identity orientated chain
   for the issuance, lifecycle management and settlement of regulated securities.
+- [Quantova](https://github.com/Quantova/Quantova-Chain).
 - [Radix](https://github.com/radixdlt/radixdlt-scrypto).
   Sharded smart contract DeFi platform.
 - [RsNano](https://github.com/simpago/rsnano-node).
@@ -229,6 +230,7 @@
 ## Cryptography
 - [Awesome Cryptography Rust](https://github.com/rust-cc/awesome-cryptography-rust).
 - [Dalek Cryptography](https://github.com/dalek-cryptography).
+- [Q-Crypto](https://github.com/Quantova/Q-Crypto).
 - [Za!](https://github.com/adria0/za).
   An experimental rust zksnarks compiler with embeeded bellman-bn128
   prover.
