@@ -28,6 +28,9 @@
   A library for creating and parsing Bitcoin Cash transactions.
 - [Casper](https://github.com/casper-network/casper-node).
   A decentralized L1 PoS blockchain designed to accelerate enterprise and developer adoption.
+- [Centrium L1](https://github.com/dojlidagleb-hub/centrium-l1).
+  Post-quantum Rust Layer-1 core with hybrid Ed25519 + ML-DSA-65 signatures,
+  SLH-DSA checkpoints, and native Undo Windows.
 - [Chainflip](https://github.com/chainflip-io/chainflip-backend/).
   Native Cross-Chain Swaps.
 - [CITA](https://github.com/cryptape/cita).
