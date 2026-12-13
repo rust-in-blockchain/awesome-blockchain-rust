@@ -267,6 +267,9 @@
   private equivalent.
 - [ink!athon](https://github.com/scio-labs/inkathon).
   Full-Stack DApp Boilerplate for Substrate and ink! Smart Contracts.
+- [FTL / lp-zap](https://github.com/staccDOTsol/ftl).
+  Real-time 37-DEX Solana LP firehose and `no_std` Pinocchio atomic
+  `lp-zap` v4 transaction composer (live at https://ftl.holosol.xyz).
 
 ## Other
 - [abscissa](https://github.com/iqlusioninc/abscissa).
@@ -280,6 +283,10 @@
   An ongoing Rust implementation of an ERC-4337 (Account Abstraction) Bundler.
 - [Solana VS Code Extension](https://github.com/Ackee-Blockchain/solana-vscode).
   VS Code extension for Solana with built-in static analysis detectors and fuzzing coverage visualization.
+- [Holosol (holo-gw)](https://github.com/staccDOTsol/holosol-iaas).
+  Rust 14-chain x402 v2 SuperRPC gateway serving Solana and 13 EVM chains
+  over JSON-RPC, WebSocket, Yellowstone gRPC, and MCP (live at
+  https://holosol.xyz).
 
 ## Contribute
 Contributions are most welcome.
