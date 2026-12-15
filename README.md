@@ -280,6 +280,10 @@
   An ongoing Rust implementation of an ERC-4337 (Account Abstraction) Bundler.
 - [Solana VS Code Extension](https://github.com/Ackee-Blockchain/solana-vscode).
   VS Code extension for Solana with built-in static analysis detectors and fuzzing coverage visualization.
+- [BTC Migration Kit](https://github.com/btcmigrationkit/btc-migration-kit).
+  Rust crates, CLI and desktop app that classify the unspent outputs of a
+  Bitcoin wallet under BIP 362 (is the public key already on chain?) and
+  prepare unsigned PSBTs to move the exposed ones.
 
 ## Contribute
 Contributions are most welcome.
