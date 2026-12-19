@@ -108,6 +108,8 @@
   for the issuance, lifecycle management and settlement of regulated securities.
 - [Radix](https://github.com/radixdlt/radixdlt-scrypto).
   Sharded smart contract DeFi platform.
+-  [Rime](https://github.com/rime-network/rime).
+  Quantum-resistant PoW UTXO blockchain in Rust (RandomX, ML-DSA-65 + SLH-DSA-SHAKE-128s, hybrid ML-KEM-768 P2P).
 - [RsNano](https://github.com/simpago/rsnano-node).
   A rust port of Nano: the eco-friendly & feeless digital currency
 - [Secret Network](https://github.com/SecretFoundation/SecretNetwork).
