@@ -26,6 +26,8 @@
   Building the safest and most scalable Layer 1 blockchain..
 - [Bitcoin Cash](https://github.com/be-cash/bitcoin-cash).
   A library for creating and parsing Bitcoin Cash transactions.
+- [Blazar Bot Chain](https://github.com/cannergtfo-commits/blazar-bot-chain).
+  Post-quantum proof-of-work layer 1 with ML-DSA-65 signatures, WASM smart contracts and a local agent API/MCP.
 - [Casper](https://github.com/casper-network/casper-node).
   A decentralized L1 PoS blockchain designed to accelerate enterprise and developer adoption.
 - [Chainflip](https://github.com/chainflip-io/chainflip-backend/).
