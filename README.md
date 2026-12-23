@@ -187,6 +187,8 @@
   Erlang-inspired runtime for WebAssembly.
 - [Polygon Miden](https://github.com/maticnetwork/miden).
   SNARK based VM.
+- [solscript](https://github.com/cryptuon/solscript).
+  Compiler from a subset of Solidity to Solana Anchor programs, with a language server (pre-1.0, unaudited).
 - [SVM](https://github.com/spacemeshos/svm)
   Spacemesh Virtual Machine.
 - [Wasmi](https://github.com/paritytech/wasmi).
