@@ -16,6 +16,8 @@
 - [License](#license)
 
 ## Blockchains
+- [Abium](https://github.com/AbiumFund/abium-chain).
+  Layer 1 with its own block format and BFT consensus, Ed25519 and BLAKE3. Open testnet.
 - [Aleo](https://github.com/AleoNet/snarkOS).
   Decentralized operating system for zero-knowledge applications.
 - [Aleph Zero](https://github.com/aleph-zero-foundation).
